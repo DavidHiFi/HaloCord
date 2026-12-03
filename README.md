@@ -1,3 +1,6 @@
+> [!WARNING]
+> **No longer maintained.** This Electron version of HaloCord is retired and kept public for reference and resources only. Active work has moved to [HaloCord for Yapfast](https://github.com/DavidHiFi/HaloCord-Yapfast).
+
 <div align="center">
 
 <img src="desktop/brand/icon.png" alt="HaloCord app icon" width="112">
